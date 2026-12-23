@@ -1,0 +1,28 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+*.log
+.vercel/
+
+# Local provider configuration and downloaded credentials
+supabase/.temp/
+supabase/.branches/
+supabase/*.local.sql
+client_secret*.json
+credentials*.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+
+.vercel
+
+# Personal entrance films and posters stay out of public Git history.
+/public/entrance-film.*
+/public/our-hall.*

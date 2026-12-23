@@ -1,0 +1,291 @@
+{
+  "laedooba": {
+    "duration": 229.9,
+    "source": 5791092,
+    "lines": {
+      "Intimate": [32.9, 121.9, 171.3],
+      "Happy": [38.2, 96.6, 121.9],
+      "Nostalgic": [115.7, 190.6],
+      "Romantic": [196.2]
+    }
+  },
+  "gehrahua": {
+    "duration": 362.4,
+    "source": 33036359,
+    "lines": {
+      "Peaceful": [17.3, 36.4, 94.1, 201.6, 247.7, 263],
+      "Romantic": [36.4, 169.8, 232.3, 277.3],
+      "Nostalgic": [124.8, 140.2],
+      "Comforting": [151.1]
+    }
+  },
+  "preetre": {
+    "duration": 196.5,
+    "source": 24117029,
+    "lines": {
+      "Intimate": [7.5, 21.9, 104.2],
+      "Romantic": [11.2, 29.3, 44.7, 89.3, 108.9, 130.1, 160.2],
+      "Comforting": [11.2, 25.6, 44.7, 100.5, 130.1, 154.5, 171.3],
+      "Peaceful": [111.1, 126.4]
+    }
+  },
+  "janiye": {
+    "duration": 223.4,
+    "source": 6652580,
+    "lines": {
+      "Romantic": [25.7, 40.9, 73.5, 97.7, 129.6, 167, 192.5],
+      "Comforting": [147.3]
+    }
+  },
+  "ikvaariaa": {
+    "duration": 274.8,
+    "source": 29723413,
+    "lines": {
+      "Romantic": [53.4, 112.9, 158.1, 203.7],
+      "Peaceful": [68.1],
+      "Happy": [135.5],
+      "Nostalgic": [225.4]
+    }
+  },
+  "aajkebaad": {
+    "duration": 217.2,
+    "source": 2625433,
+    "lines": {
+      "Romantic": [30.2, 45.8],
+      "Happy": [45.8],
+      "Comforting": [61.3, 77.8, 99.9, 120.8, 177.3, 193.7],
+      "Intimate": [108.1],
+      "Nostalgic": [116.3]
+    }
+  },
+  "kaahemose": {
+    "duration": 219.1,
+    "source": 33398509,
+    "lines": {
+      "Romantic": [26.6, 61.7, 79.4, 141.7, 168.3, 186.1],
+      "Happy": [26.6],
+      "Nostalgic": [26.6],
+      "Intimate": [35.4, 52.8, 70.5, 159.4, 177.2],
+      "Comforting": [125.5]
+    }
+  },
+  "paljalebi": {
+    "duration": 247.3,
+    "source": 13282403,
+    "lines": {
+      "Nostalgic": [28.8, 121.7, 135.1, 186.4],
+      "Intimate": [36.1, 193.6],
+      "Comforting": [49.2, 63.5, 106.4, 121.7, 135.1, 206.7, 221.1],
+      "Peaceful": [49.2, 206.7],
+      "Happy": [56.4, 213.9],
+      "Romantic": [114.8]
+    }
+  },
+  "meribanogikya": {
+    "duration": 215.1,
+    "source": 7194273,
+    "lines": {
+      "Romantic": [43.2, 68.6, 162.7],
+      "Happy": [58.8],
+      "Peaceful": [116.3],
+      "Comforting": [141.9],
+      "Intimate": [147.2]
+    }
+  },
+  "itnisibaathain": {
+    "duration": 294.9,
+    "source": 6035835,
+    "lines": {
+      "Intimate": [23, 204.2],
+      "Romantic": [
+        38.2, 60.9, 85.8, 112, 147.3, 166.6, 198.2, 216.2, 245.6, 270.3
+      ],
+      "Happy": [112],
+      "Nostalgic": [228.7]
+    }
+  },
+  "ishqdibaajiyaan": {
+    "duration": 287.2,
+    "source": 20430780,
+    "lines": {
+      "Romantic": [15.7, 68.1, 114.8, 257.1],
+      "Intimate": [22.1, 74.4, 133.6, 165.5],
+      "Comforting": [22.1, 133.6, 165.5],
+      "Nostalgic": [207.4],
+      "Peaceful": [213.5]
+    }
+  },
+  "phiraurkyachahiye": {
+    "duration": 266.1,
+    "source": 16386824,
+    "lines": {
+      "Nostalgic": [21.2, 35.8, 59.7, 74.1, 179.9, 194.2],
+      "Peaceful": [127.8, 143.2],
+      "Romantic": [157.7]
+    }
+  },
+  "khat": {
+    "duration": 296.3,
+    "source": 32325820,
+    "lines": {
+      "Comforting": [44.1, 236.2],
+      "Happy": [140.1],
+      "Intimate": [145.5],
+      "Romantic": [225.4]
+    }
+  },
+  "leja": {
+    "duration": 198.1,
+    "source": 36043250,
+    "lines": {
+      "Peaceful": [8.2, 27.8, 41.8],
+      "Romantic": [18, 32.6],
+      "Nostalgic": [44.3]
+    }
+  },
+  "dilhitohhai": {
+    "duration": 280.5,
+    "source": 19112807,
+    "lines": {
+      "Romantic": [36.6, 68.6, 81.8, 95.4, 133, 154.5, 170.2, 212.7, 228.9],
+      "Intimate": [201.9]
+    }
+  },
+  "daryaa": {
+    "duration": 262,
+    "source": 7790552,
+    "lines": {
+      "Romantic": [54.6, 135.5],
+      "Intimate": [119.9]
+    }
+  },
+  "jaisemeratu": {
+    "duration": 256.1,
+    "source": 13283522,
+    "lines": {
+      "Romantic": [20.2, 39.2, 98.3, 118, 192.5],
+      "Happy": [94.3, 192.5],
+      "Nostalgic": [168.2, 187.7],
+      "Intimate": [182.6]
+    }
+  },
+  "sweetheart": {
+    "duration": 212.2,
+    "source": 516448,
+    "lines": {
+      "Intimate": [31.6],
+      "Peaceful": [31.6],
+      "Happy": [50.9, 66.6, 101.9, 121.4, 156.3, 187.5],
+      "Comforting": [129],
+      "Romantic": [144.6]
+    }
+  },
+  "muskuraneromantic": {
+    "duration": 334.4,
+    "source": 7167012,
+    "lines": {
+      "Happy": [22.2, 207.8, 226.6, 266.6],
+      "Comforting": [134.5, 153.3]
+    }
+  },
+  "ennasona": {
+    "duration": 213.7,
+    "source": 4178028,
+    "lines": {
+      "Romantic": [
+        9.3, 23.6, 38, 52.4, 98, 112.4, 126.9, 141.2, 154.5, 170.1, 184.5
+      ],
+      "Intimate": [88.4],
+      "Comforting": [98, 170.1],
+      "Peaceful": [165.3]
+    }
+  },
+  "tenusangrakhna": {
+    "duration": 249.9,
+    "source": 16457988,
+    "lines": {
+      "Comforting": [23.2, 40.7, 93, 110.5, 197.8, 215.1],
+      "Romantic": [176.6]
+    }
+  },
+  "kaabilhoon": {
+    "duration": 314.1,
+    "source": 34116338,
+    "lines": {
+      "Intimate": [32.1, 78.6, 178.7, 262.7],
+      "Nostalgic": [40, 86.7, 186.5, 270.6],
+      "Peaceful": [84.2, 268],
+      "Romantic": [160.1, 228],
+      "Happy": [163.1]
+    }
+  },
+  "qaydese": {
+    "duration": 215.1,
+    "source": 32708350,
+    "lines": {
+      "Romantic": [19.7, 39.7, 75.6, 89.6, 129.6, 149.7, 169.7],
+      "Happy": [19.7, 39.7, 129.6, 169.7],
+      "Peaceful": [70.7],
+      "Comforting": [109.4]
+    }
+  },
+  "tujhkococktail2": {
+    "duration": 342.4,
+    "source": 37163274,
+    "lines": {
+      "Romantic": [73.2, 232.9, 290.6],
+      "Happy": [79.6, 181.8],
+      "Comforting": [123.4],
+      "Intimate": [136.2, 245.9],
+      "Nostalgic": [143.6, 232.9]
+    }
+  },
+  "tootajokabhitara": {
+    "duration": 305.1,
+    "source": 8344928,
+    "lines": {
+      "Happy": [42.3],
+      "Peaceful": [49.6],
+      "Intimate": [159.6],
+      "Comforting": [176.2],
+      "Nostalgic": [176.2],
+      "Romantic": [219.8, 233.1]
+    }
+  },
+  "rehbara": {
+    "duration": 173.2,
+    "source": 39393814,
+    "lines": {
+      "Intimate": [11.4, 88.1, 128.9],
+      "Nostalgic": [33.8],
+      "Romantic": [40.8, 106.6, 128.9],
+      "Peaceful": [126.4]
+    }
+  },
+  "aajaomeritamanna": {
+    "duration": 245.7,
+    "source": 25008520,
+    "lines": {
+      "Romantic": [26.1, 43.2, 95, 111.1, 161.9, 178.4],
+      "Happy": [178.4]
+    }
+  },
+  "kaafihaina": {
+    "duration": 195.2,
+    "source": 38438861,
+    "lines": {
+      "Nostalgic": [11.8, 141.5],
+      "Romantic": [16, 52.6, 69.4, 108.7, 141.5, 170.7],
+      "Intimate": [21.7],
+      "Comforting": [46.9, 62.3, 76.7, 108.7, 148.1, 163.7]
+    }
+  },
+  "theherja": {
+    "duration": 161.9,
+    "source": 2741824,
+    "lines": {
+      "Peaceful": [57.6, 114.7],
+      "Romantic": [83.1]
+    }
+  }
+}
